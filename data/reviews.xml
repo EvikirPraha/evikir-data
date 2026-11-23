@@ -1,6 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <reviews>
  <review>
+  <rating_id>962361827</rating_id>
+  <source>regular</source>
+  <ordered>1794777058</ordered>
+  <unix_timestamp>1795344278</unix_timestamp>
+  <total_rating>5</total_rating>
+  <recommends>1</recommends>
+  <delivery_time>5</delivery_time>
+  <transport_quality>5</transport_quality>
+  <communication>5</communication>
+  <summary><![CDATA[Dobré ceny, rychlé doručení.]]></summary>
+  <order_id>2026006283</order_id>
+ </review>
+ <review>
   <rating_id>945119029</rating_id>
   <source>regular</source>
   <ordered>1788112265</ordered>
@@ -6769,19 +6782,5 @@ nízké ceny
 rychlé dodání]]></pros>
   <summary><![CDATA[Byl to můj druhý nákup a naprostá spokojenost, rychlost dodání excelentní.]]></summary>
   <order_id>2023001430</order_id>
- </review>
- <review>
-  <rating_id>674669726</rating_id>
-  <source>regular</source>
-  <ordered>1688316958</ordered>
-  <unix_timestamp>1688885321</unix_timestamp>
-  <total_rating>5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>5</delivery_time>
-  <transport_quality>4</transport_quality>
-  <communication>4</communication>
-  <pros><![CDATA[Rychlost a cena
-Nic]]></pros>
-  <order_id>2023001428</order_id>
  </review>
 </reviews>
