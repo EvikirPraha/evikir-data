@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <reviews>
  <review>
+  <rating_id>963871090</rating_id>
+  <source>regular</source>
+  <ordered>1795190933</ordered>
+  <unix_timestamp>1795811892</unix_timestamp>
+  <total_rating>5</total_rating>
+  <recommends>1</recommends>
+  <communication>4.5</communication>
+  <pros><![CDATA[Rychlé dodání
+Výhodná cena]]></pros>
+  <order_id>2026006404</order_id>
+ </review>
+ <review>
   <rating_id>962361827</rating_id>
   <source>regular</source>
   <ordered>1794777058</ordered>
@@ -6766,21 +6778,5 @@ cena]]></pros>
   <communication>5</communication>
   <summary><![CDATA[Zboží skladem, komunikace, zboží komplet není třeba jinde doobjednat, děkuji za obchod, za mě  jednička s hvězdičkou.]]></summary>
   <order_id>2023001548</order_id>
- </review>
- <review>
-  <rating_id>674742854</rating_id>
-  <source>regular</source>
-  <ordered>1688360756</ordered>
-  <unix_timestamp>1688965686</unix_timestamp>
-  <total_rating>5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>5</delivery_time>
-  <transport_quality>5</transport_quality>
-  <communication>5</communication>
-  <pros><![CDATA[široký sortiment
-nízké ceny
-rychlé dodání]]></pros>
-  <summary><![CDATA[Byl to můj druhý nákup a naprostá spokojenost, rychlost dodání excelentní.]]></summary>
-  <order_id>2023001430</order_id>
  </review>
 </reviews>
