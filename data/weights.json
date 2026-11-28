@@ -14778,5 +14778,15 @@
     "code": "9252",
     "name": "Ventilační kanál trubkový V129 x 1000 mm",
     "weight_g": 100000.0
+  },
+  {
+    "code": "9255",
+    "name": "Kohout kulový s odvodněním 6/4\", RAFTEC (WDRH05)",
+    "weight_g": 1028.0
+  },
+  {
+    "code": "9256",
+    "name": "Kohout kulový s odvodněním 2\", RAFTEC (WDRH06)",
+    "weight_g": 1395.0
   }
 ]
