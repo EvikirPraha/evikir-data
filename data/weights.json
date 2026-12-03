@@ -3901,12 +3901,12 @@
   },
   {
     "code": "4552",
-    "name": "Termostatický ventil 1/2\" x 3/4\" s eurokonusem rohový",
+    "name": "Termostatický ventil 1/2\" x 3/4\" s eurokonusem a s regulací, rohový",
     "weight_g": 195.0
   },
   {
     "code": "4553",
-    "name": "Termostatický ventil 1/2\" x 3/4\" s eurokonusem, přímý",
+    "name": "Termostatický ventil 1/2\" x 3/4\" s eurokonusem a s regulací, přímý",
     "weight_g": 218.0
   },
   {
@@ -11116,7 +11116,7 @@
   },
   {
     "code": "8372",
-    "name": "Termostatický ventil 1/2\" s regulací, rohový, RAFTEC (KPT11)",
+    "name": "Termostatický ventil 1/2\", rohový, RAFTEC (KPT11)",
     "weight_g": 210.0
   },
   {
@@ -11126,7 +11126,7 @@
   },
   {
     "code": "8374",
-    "name": "Termostatický ventil 1/2\" s regulací, přímý, RAFTEC (PKPT11)",
+    "name": "Termostatický ventil 1/2\", přímý, RAFTEC (PKPT11)",
     "weight_g": 219.0
   },
   {
@@ -13486,12 +13486,12 @@
   },
   {
     "code": "8919",
-    "name": "Termostatický ventil 3/4\" s regulací, rohový, RAFTEC (KPT21)",
+    "name": "Termostatický ventil 3/4\", rohový, RAFTEC (KPT21)",
     "weight_g": 239.0
   },
   {
     "code": "8920",
-    "name": "Termostatický ventil 3/4\" s regulací, přímý, RAFTEC (PKPT21)",
+    "name": "Termostatický ventil 3/4\", přímý, RAFTEC (PKPT21)",
     "weight_g": 254.0
   },
   {
@@ -14052,7 +14052,7 @@
   {
     "code": "9060",
     "name": "Mosazné šroubení topenářské 1\", 40 Bar, přímé, RAFTEC",
-    "weight_g": 282.0
+    "weight_g": 276.0
   },
   {
     "code": "9061",
@@ -14701,12 +14701,12 @@
   },
   {
     "code": "9234",
-    "name": "Termostatický ventil s regulací 1/2\" přímý, MELSCHER (HR1201)",
+    "name": "Termostatický ventil 1/2\" přímý, MELSCHER (HR1201)",
     "weight_g": 231.0
   },
   {
     "code": "9233",
-    "name": "Termostatický ventil s regulací 1/2\" rohový, MELSCHER (HR1203)",
+    "name": "Termostatický ventil 1/2\" rohový, MELSCHER (HR1203)",
     "weight_g": 225.0
   },
   {
@@ -14783,6 +14783,11 @@
     "code": "9252",
     "name": "Ventilační kanál trubkový V129 x 1000 mm",
     "weight_g": 100000.0
+  },
+  {
+    "code": "9253",
+    "name": "Automatický dopouštěcí ventil topného systému 1/2\", RAFTEC (RAMV01)",
+    "weight_g": 660.0
   },
   {
     "code": "9255",
