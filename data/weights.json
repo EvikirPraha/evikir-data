@@ -10565,6 +10565,11 @@
     "weight_g": 63.0
   },
   {
+    "code": "8243",
+    "name": "Stahovací pásky 300x4,8mm, 25ks, černé",
+    "weight_g": 56.0
+  },
+  {
     "code": "8244",
     "name": "Stahovací pásky 370x4,8mm, 25ks, černé",
     "weight_g": 65.0
@@ -14798,5 +14803,20 @@
     "code": "9256",
     "name": "Kohout kulový s odvodněním 2\", RAFTEC (WDRH06)",
     "weight_g": 1395.0
+  },
+  {
+    "code": "9267",
+    "name": "Půlšroubení 1/2\" x 1/2\", mosaz",
+    "weight_g": 51.0
+  },
+  {
+    "code": "9268",
+    "name": "Půlšroubení 3/4\" x 3/4\", mosaz",
+    "weight_g": 84.0
+  },
+  {
+    "code": "9269",
+    "name": "Půlšroubení 1\" x 1\", mosaz",
+    "weight_g": 131.0
   }
 ]
