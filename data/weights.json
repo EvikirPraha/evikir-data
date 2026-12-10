@@ -13695,9 +13695,29 @@
     "weight_g": 297.0
   },
   {
+    "code": "8968",
+    "name": "Rychle montovatelná čerpací skupina 1\" x 6/4\" s termoventilem, RAFTEC (RPMGTB05)",
+    "weight_g": 5000.0
+  },
+  {
+    "code": "8969",
+    "name": "Rychlemontážní skupina čerpadel s přímým okruhem 1\" X 6/4\", RAFTEC (RPMGG05)",
+    "weight_g": 5000.0
+  },
+  {
+    "code": "8970",
+    "name": "Čerpadlo-směšovací skupina se servopohonem 1\" x 6/4\", RAFTEC (RPMSDG05)",
+    "weight_g": 5000.0
+  },
+  {
     "code": "8971",
     "name": "Hydraulický separátor 1\", RAFTEC (RHAI03)",
     "weight_g": 2250.0
+  },
+  {
+    "code": "8972",
+    "name": "Hydraulický separátor 6/4\", RAFTEC (RMHA05)",
+    "weight_g": 5000.0
   },
   {
     "code": "8976",
