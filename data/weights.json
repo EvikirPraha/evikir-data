@@ -13616,7 +13616,7 @@
   },
   {
     "code": "8949",
-    "name": "Páska teflonová pro těsnění závitů 0,1 x 12 mm/12 m, MELSCHER",
+    "name": "Páska teflonová pro těsnění závitů 0,075 x 12 mm/12 m, MELSCHER",
     "weight_g": 13.0
   },
   {
@@ -14823,6 +14823,11 @@
     "code": "9256",
     "name": "Kohout kulový s odvodněním 2\", RAFTEC (WDRH06)",
     "weight_g": 1395.0
+  },
+  {
+    "code": "9262",
+    "name": "Magnetický filtr 3/4\", RAFTEC (DBGS2020)",
+    "weight_g": 697.0
   },
   {
     "code": "9267",
