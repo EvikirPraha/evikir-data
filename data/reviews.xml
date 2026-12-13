@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <reviews>
  <review>
+  <rating_id>969136127</rating_id>
+  <source>regular</source>
+  <ordered>1796561747</ordered>
+  <unix_timestamp>1797170048</unix_timestamp>
+  <total_rating>5</total_rating>
+  <recommends>1</recommends>
+  <delivery_time>5</delivery_time>
+  <transport_quality>2.5</transport_quality>
+  <communication>5</communication>
+  <pros><![CDATA[Zboží dorazilo rychle
+Dobré ceny
+Dobrá komunikace]]></pros>
+  <order_id>2026006730</order_id>
+ </review>
+ <review>
   <rating_id>965152518</rating_id>
   <source>regular</source>
   <ordered>1795548729</ordered>
@@ -6781,18 +6796,5 @@ Klum, WC manžeta ø 110 mm, přímá PR7090C. Musel jsem koupit jinou.]]></cons
   <communication>5</communication>
   <summary><![CDATA[velmi zajímavý sortiment.]]></summary>
   <order_id>2023001836</order_id>
- </review>
- <review>
-  <rating_id>683922700</rating_id>
-  <source>regular</source>
-  <ordered>1692353004</ordered>
-  <unix_timestamp>1692939930</unix_timestamp>
-  <total_rating>5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>5</delivery_time>
-  <transport_quality>5</transport_quality>
-  <communication>5</communication>
-  <summary><![CDATA[spokojenost]]></summary>
-  <order_id>2023001839</order_id>
  </review>
 </reviews>
