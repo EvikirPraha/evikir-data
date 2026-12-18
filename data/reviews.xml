@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <reviews>
  <review>
+  <rating_id>971175648</rating_id>
+  <source>regular</source>
+  <ordered>1796979554</ordered>
+  <unix_timestamp>1797578177</unix_timestamp>
+  <total_rating>4</total_rating>
+  <recommends>1</recommends>
+  <transport_quality>5</transport_quality>
+  <pros><![CDATA[Výhodná cena]]></pros>
+  <summary><![CDATA[Doručeno bez problémů]]></summary>
+  <order_id>2026006845</order_id>
+ </review>
+ <review>
+  <rating_id>970939217</rating_id>
+  <source>regular</source>
+  <ordered>1796925788</ordered>
+  <unix_timestamp>1797499443</unix_timestamp>
+  <total_rating>5</total_rating>
+  <recommends>1</recommends>
+  <delivery_time>5</delivery_time>
+  <transport_quality>5</transport_quality>
+  <communication>5</communication>
+  <pros><![CDATA[Zboží dorazilo rychle]]></pros>
+  <order_id>2026006838</order_id>
+ </review>
+ <review>
   <rating_id>970113241</rating_id>
   <source>regular</source>
   <ordered>1796756669</ordered>
@@ -6774,32 +6799,5 @@ Klum, WC manžeta ø 110 mm, přímá PR7090C. Musel jsem koupit jinou.]]></cons
   <communication>5</communication>
   <pros><![CDATA[Rychlost]]></pros>
   <order_id>2023001918</order_id>
- </review>
- <review>
-  <rating_id>685504283</rating_id>
-  <source>regular</source>
-  <ordered>1693101035</ordered>
-  <unix_timestamp>1693670430</unix_timestamp>
-  <total_rating>5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>5</delivery_time>
-  <transport_quality>5</transport_quality>
-  <communication>4.5</communication>
-  <pros><![CDATA[Rychlost,ochota, komunikace, sortiment konecne i cena zbozi.]]></pros>
-  <cons><![CDATA[Snad jen cena doruceni...]]></cons>
-  <order_id>2023001915</order_id>
- </review>
- <review>
-  <rating_id>684165665</rating_id>
-  <source>regular</source>
-  <ordered>1692512167</ordered>
-  <unix_timestamp>1693148164</unix_timestamp>
-  <total_rating>5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>5</delivery_time>
-  <transport_quality>5</transport_quality>
-  <communication>5</communication>
-  <pros><![CDATA[vse v poradku]]></pros>
-  <order_id>2023001849</order_id>
  </review>
 </reviews>
