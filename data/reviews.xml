@@ -1,6 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <reviews>
  <review>
+  <rating_id>972344969</rating_id>
+  <source>regular</source>
+  <ordered>1797233621</ordered>
+  <unix_timestamp>1797837163</unix_timestamp>
+  <total_rating>5</total_rating>
+  <recommends>1</recommends>
+  <communication>5</communication>
+  <pros><![CDATA[Zboží dorazilo rychle
+Dobrá komunikace
+Zboží odpovídalo popisu
+Spolehlivý obchod
+Dobré ceny]]></pros>
+  <order_id>2026006898</order_id>
+ </review>
+ <review>
+  <rating_id>972055946</rating_id>
+  <source>regular</source>
+  <ordered>1797175399</ordered>
+  <unix_timestamp>1797774877</unix_timestamp>
+  <total_rating>5</total_rating>
+  <recommends>1</recommends>
+  <delivery_time>5</delivery_time>
+  <transport_quality>5</transport_quality>
+  <communication>5</communication>
+  <pros><![CDATA[Rychlé dodání]]></pros>
+  <order_id>2026006882</order_id>
+ </review>
+ <review>
+  <rating_id>969040804</rating_id>
+  <source>regular</source>
+  <ordered>1796545135</ordered>
+  <unix_timestamp>1797761635</unix_timestamp>
+  <total_rating>5</total_rating>
+  <recommends>1</recommends>
+  <delivery_time>5</delivery_time>
+  <transport_quality>5</transport_quality>
+  <communication>5</communication>
+  <pros><![CDATA[Rychlé dodání
+Pečlivě zabaleno
+Výhodná cena]]></pros>
+  <order_id>2026006724</order_id>
+ </review>
+ <review>
+  <rating_id>971423457</rating_id>
+  <source>regular</source>
+  <ordered>1797014942</ordered>
+  <unix_timestamp>1797761463</unix_timestamp>
+  <total_rating>5</total_rating>
+  <recommends>1</recommends>
+  <delivery_time>5</delivery_time>
+  <transport_quality>5</transport_quality>
+  <communication>5</communication>
+  <pros><![CDATA[Rychlé dodání]]></pros>
+  <order_id>2026006857</order_id>
+ </review>
+ <review>
   <rating_id>971175648</rating_id>
   <source>regular</source>
   <ordered>1796979554</ordered>
@@ -6747,57 +6803,5 @@ Klum, WC manžeta ø 110 mm, přímá PR7090C. Musel jsem koupit jinou.]]></cons
   <communication>5</communication>
   <summary><![CDATA[Dodává levně nedostatkové zboží.]]></summary>
   <order_id>2023002069</order_id>
- </review>
- <review>
-  <rating_id>687655712</rating_id>
-  <source>regular</source>
-  <ordered>1694017516</ordered>
-  <unix_timestamp>1694618340</unix_timestamp>
-  <total_rating>5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>5</delivery_time>
-  <transport_quality>5</transport_quality>
-  <communication>5</communication>
-  <pros><![CDATA[SOLIDNÍ CENY]]></pros>
-  <order_id>2023002043</order_id>
- </review>
- <review>
-  <rating_id>686871263</rating_id>
-  <source>regular</source>
-  <ordered>1693692197</ordered>
-  <unix_timestamp>1694328918</unix_timestamp>
-  <total_rating>5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>5</delivery_time>
-  <transport_quality>5</transport_quality>
-  <communication>5</communication>
-  <summary><![CDATA[Velmi rychlé doručení, dobre ceny. Spokojenost.]]></summary>
-  <order_id>2023001991</order_id>
- </review>
- <review>
-  <rating_id>685973413</rating_id>
-  <source>regular</source>
-  <ordered>1693292253</ordered>
-  <unix_timestamp>1693890953</unix_timestamp>
-  <total_rating>5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>5</delivery_time>
-  <transport_quality>4.5</transport_quality>
-  <communication>5</communication>
-  <pros><![CDATA[super rychlé vyřízení, odeslání zboží v den objednávky a doručeno na druhý den,doporučuji]]></pros>
-  <order_id>2023001946</order_id>
- </review>
- <review>
-  <rating_id>685551769</rating_id>
-  <source>regular</source>
-  <ordered>1693132677</ordered>
-  <unix_timestamp>1693724660</unix_timestamp>
-  <total_rating>5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>5</delivery_time>
-  <transport_quality>5</transport_quality>
-  <communication>5</communication>
-  <pros><![CDATA[Rychlost]]></pros>
-  <order_id>2023001918</order_id>
  </review>
 </reviews>
