@@ -4405,6 +4405,11 @@
     "weight_g": 302.0
   },
   {
+    "code": "6999",
+    "name": "Dřezová nebo umyvadlová nástěnná baterie 100 mm,TITANIA IRIS chrom 92077,0",
+    "weight_g": 1189.0
+  },
+  {
     "code": "5441",
     "name": "Dřezová nebo umyvadlová nástěnná baterie 150 mm,TITANIA IRIS chrom 92076,0",
     "weight_g": 1246.0
@@ -14800,6 +14805,11 @@
     "weight_g": 532.0
   },
   {
+    "code": "9248",
+    "name": "Regulátor tlaku 1/2\", 3–3.5 bar, EASYRID",
+    "weight_g": 191.0
+  },
+  {
     "code": "9251",
     "name": "Ventilační kanál plochý 110 x 55 x 1500 mm",
     "weight_g": 100000.0
@@ -14825,9 +14835,19 @@
     "weight_g": 1395.0
   },
   {
+    "code": "9258",
+    "name": "CU přechod 4270G (A x IG) 28-6/4\" vnitřní",
+    "weight_g": 152.0
+  },
+  {
     "code": "9262",
     "name": "Magnetický filtr 3/4\", RAFTEC (DBGS2020)",
     "weight_g": 697.0
+  },
+  {
+    "code": "9263",
+    "name": "Magnetický filtr 3/4\", RAFTEC (DBGU2020)",
+    "weight_g": 641.0
   },
   {
     "code": "9264",
@@ -14858,6 +14878,16 @@
     "code": "9269",
     "name": "Půlšroubení 1\" x 1\", mosaz",
     "weight_g": 131.0
+  },
+  {
+    "code": "9270",
+    "name": "HT Koncovka 40 mm rohová, pro připojení hadice 10-13 mm",
+    "weight_g": 22.0
+  },
+  {
+    "code": "9271",
+    "name": "HT Koncovka 50 mm rohová, pro připojení hadice 10-13 mm",
+    "weight_g": 26.0
   },
   {
     "code": "9272",
