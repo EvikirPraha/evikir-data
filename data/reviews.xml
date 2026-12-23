@@ -1,6 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <reviews>
  <review>
+  <rating_id>969956192</rating_id>
+  <source>regular</source>
+  <ordered>1796731029</ordered>
+  <unix_timestamp>1797966154</unix_timestamp>
+  <total_rating>5</total_rating>
+  <recommends>1</recommends>
+  <delivery_time>5</delivery_time>
+  <communication>5</communication>
+  <pros><![CDATA[Vše proběhlo bez problémů
+Široký výběr zboží
+Výhodná cena
+Dobrá komunikace
+Zboží odpovídalo popisu
+Rychlé dodání]]></pros>
+  <order_id>2026006787</order_id>
+ </review>
+ <review>
+  <rating_id>973071942</rating_id>
+  <source>regular</source>
+  <ordered>1797344116</ordered>
+  <unix_timestamp>1797930079</unix_timestamp>
+  <recommends>1</recommends>
+  <pickup_time>4.5</pickup_time>
+  <pros><![CDATA[Rychle připraveno k vyzvednutí]]></pros>
+  <order_id>2026006936</order_id>
+ </review>
+ <review>
   <rating_id>972344969</rating_id>
   <source>regular</source>
   <ordered>1797233621</ordered>
@@ -6775,33 +6802,5 @@ Ceny]]></pros>
   <communication>5</communication>
   <pros><![CDATA[Vše OK]]></pros>
   <order_id>2023002081</order_id>
- </review>
- <review>
-  <rating_id>688326632</rating_id>
-  <source>regular</source>
-  <ordered>1694361419</ordered>
-  <unix_timestamp>1694937313</unix_timestamp>
-  <total_rating>4.5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>4.5</delivery_time>
-  <transport_quality>5</transport_quality>
-  <communication>5</communication>
-  <pros><![CDATA[Lepší ceny.]]></pros>
-  <cons><![CDATA[Škoda, že nemají všechny Tectite Sprint tvarovky.
-Klum, WC manžeta ø 110 mm, přímá PR7090C. Musel jsem koupit jinou.]]></cons>
-  <order_id>2023002073</order_id>
- </review>
- <review>
-  <rating_id>688228654</rating_id>
-  <source>regular</source>
-  <ordered>1694328906</ordered>
-  <unix_timestamp>1694925718</unix_timestamp>
-  <total_rating>5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>5</delivery_time>
-  <transport_quality>5</transport_quality>
-  <communication>5</communication>
-  <summary><![CDATA[Dodává levně nedostatkové zboží.]]></summary>
-  <order_id>2023002069</order_id>
  </review>
 </reviews>
