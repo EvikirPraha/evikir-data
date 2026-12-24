@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <reviews>
  <review>
+  <rating_id>973590331</rating_id>
+  <source>regular</source>
+  <ordered>1797438365</ordered>
+  <unix_timestamp>1798050408</unix_timestamp>
+  <total_rating>5</total_rating>
+  <recommends>1</recommends>
+  <pickup_time>5</pickup_time>
+  <pickup_quality>5</pickup_quality>
+  <communication>5</communication>
+  <pros><![CDATA[Dobrá komunikace
+Rychle připraveno k vyzvednutí]]></pros>
+  <order_id>2026006958</order_id>
+ </review>
+ <review>
   <rating_id>969956192</rating_id>
   <source>regular</source>
   <ordered>1796731029</ordered>
@@ -6789,18 +6803,5 @@ Ceny]]></pros>
   <communication>5</communication>
   <summary><![CDATA[Zatím super obchod, rychlé dodání , slušné ceny]]></summary>
   <order_id>2023002118</order_id>
- </review>
- <review>
-  <rating_id>688418864</rating_id>
-  <source>regular</source>
-  <ordered>1694409861</ordered>
-  <unix_timestamp>1695012609</unix_timestamp>
-  <total_rating>5</total_rating>
-  <recommends>1</recommends>
-  <delivery_time>5</delivery_time>
-  <transport_quality>5</transport_quality>
-  <communication>5</communication>
-  <pros><![CDATA[Vše OK]]></pros>
-  <order_id>2023002081</order_id>
  </review>
 </reviews>
